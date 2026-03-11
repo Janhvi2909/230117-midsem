@@ -1,0 +1,87 @@
+{
+    "student_metadata": {
+        "name": "Janhvi Yadav",
+        "roll_number": "230117",
+        "course": "Advanced Machine Learning",
+        "exam": "Mid-Semester Examination",
+        "part": "Part B",
+        "submission_date": "2026-03-11"
+    },
+    "llm_tools_used": [
+        {
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "provider": "OpenAI"
+        }
+    ],
+    "full_llm_interaction_log": [
+        {
+            "interaction_id": 1,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Understand what distance concentration means in high dimensions.",
+            "prompt": "What does it mean for distances to concentrate in high-dimensional spaces, and why does this matter for kernel approximation methods?",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Helped me formulate a clear violation scenario for Assumption 1 where distance concentration breaks down in low-dimensional or heavy-tailed data.",
+            "student_verification": "Verified against Assumption 1 on page 3 of the AdaptSVM paper and confirmed the mathematical limit described.",
+            "confidence_level": 5,
+            "task_tag": "Task 1.2",
+            "code_used_verbatim": false
+        },
+        {
+            "interaction_id": 2,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Understand the angular normality assumption in AdaptSVM.",
+            "prompt": "Why does AdaptSVM assume the cosine of the angle between support vectors and the test point follows a Gaussian distribution?",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Helped me understand why the normality of cos(theta_x) enables tractable Gaussian moment integrals and identify when it would be violated.",
+            "student_verification": "Verified against Assumption 2 on page 3, right column of the paper.",
+            "confidence_level": 4,
+            "task_tag": "Task 1.2",
+            "code_used_verbatim": false
+        },
+        {
+            "interaction_id": 3,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Understand the i.i.d. support vector assumption and its implications.",
+            "prompt": "In the AdaptSVM paper, support vectors are treated as i.i.d. realizations of a random variable. What breaks if this assumption fails?",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Clarified why treating SVs as i.i.d. is needed to convert the deterministic sum into an expected value framework, and what data structures violate this.",
+            "student_verification": "Verified against Section 2 of the paper where the i.i.d. treatment is introduced.",
+            "confidence_level": 4,
+            "task_tag": "Task 1.2",
+            "code_used_verbatim": false
+        }
+    ],
+    "top_5_prompts": [
+        {
+            "rank": 1,
+            "interaction_id": 1,
+            "prompt": "What does it mean for distances to concentrate in high-dimensional spaces, and why does this matter for kernel approximation methods?",
+            "why_important": "Core to understanding Assumption 1 and constructing a realistic violation scenario."
+        },
+        {
+            "rank": 2,
+            "interaction_id": 2,
+            "prompt": "Why does AdaptSVM assume the cosine of the angle between support vectors and the test point follows a Gaussian distribution?",
+            "why_important": "Directly relevant to Assumption 2 and understanding when the Gaussian integral approach fails."
+        },
+        {
+            "rank": 3,
+            "interaction_id": 3,
+            "prompt": "In the AdaptSVM paper, support vectors are treated as i.i.d. realizations of a random variable. What breaks if this assumption fails?",
+            "why_important": "Essential for identifying the third key assumption and its realistic failure scenarios."
+        }
+    ],
+    "student_declaration": {
+        "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 1.2.",
+        "understanding_acknowledged": true,
+        "signature": "Janhvi Yadav",
+        "date": "2026-03-11"
+    }
+}

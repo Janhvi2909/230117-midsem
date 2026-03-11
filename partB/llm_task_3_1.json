@@ -1,0 +1,47 @@
+{
+    "student_metadata": {
+        "name": "Janhvi Yadav",
+        "roll_number": "230117",
+        "course": "Advanced Machine Learning",
+        "exam": "Mid-Semester Examination",
+        "part": "Part B",
+        "submission_date": "2026-03-11"
+    },
+    "llm_tools_used": [
+        {
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "provider": "OpenAI"
+        }
+    ],
+    "full_llm_interaction_log": [
+        {
+            "interaction_id": 1,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Determine exactly how to ablate the fallback.",
+            "prompt": "If I want to ablate the dynamic error fallback in AdaptSVM, what threshold change simulates this?",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Suggested setting tau to infinity to completely bypass the fallback logic.",
+            "student_verification": "Confirmed this forces the algorithm to always use the surrogate function.",
+            "confidence_level": 5,
+            "task_tag": "Task 3.1",
+            "code_used_verbatim": false
+        }
+    ],
+    "top_5_prompts": [
+        {
+            "rank": 1,
+            "interaction_id": 1,
+            "prompt": "If I want to ablate the dynamic error fallback in AdaptSVM, what threshold change simulates this?",
+            "why_important": "Guided the ablation methodology."
+        }
+    ],
+    "student declaration": {
+        "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part B.",
+        "understanding acknowledged": true,
+        "signature": "Janhvi Yadav",
+        "date": "2026-03-11"
+    }
+}

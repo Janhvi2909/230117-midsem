@@ -1,0 +1,47 @@
+{
+    "student_metadata": {
+        "name": "Janhvi Yadav",
+        "roll_number": "230117",
+        "course": "Advanced Machine Learning",
+        "exam": "Mid-Semester Examination",
+        "part": "Part B",
+        "submission_date": "2026-03-11"
+    },
+    "llm_tools_used": [
+        {
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "provider": "OpenAI"
+        }
+    ],
+    "full_llm_interaction_log": [
+        {
+            "interaction_id": 1,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Plot decision boundary comparisons.",
+            "prompt": "Code to plot a scatter plot comparing original SVM continuous scores vs AdaptSVM scores with an identity line.",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Scaffolded the matplotlib plotting logic.",
+            "student_verification": "Modified axes limits and styling to match academic formatting.",
+            "confidence_level": 5,
+            "task_tag": "Task 2.3",
+            "code_used_verbatim": false
+        }
+    ],
+    "top_5_prompts": [
+        {
+            "rank": 1,
+            "interaction_id": 1,
+            "prompt": "Code to plot a scatter plot comparing original SVM continuous scores vs AdaptSVM scores with an identity line.",
+            "why_important": "Essential for demonstrating the 0.00% performance gap."
+        }
+    ],
+    "student declaration": {
+        "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part B.",
+        "understanding acknowledged": true,
+        "signature": "Janhvi Yadav",
+        "date": "2026-03-11"
+    }
+}

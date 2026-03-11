@@ -1,0 +1,68 @@
+{
+    "student_metadata": {
+        "name": "Janhvi Yadav",
+        "roll_number": "230117",
+        "course": "Advanced Machine Learning",
+        "exam": "Mid-Semester Examination",
+        "part": "Part B",
+        "submission_date": "2026-03-11"
+    },
+    "llm_tools_used": [
+        {
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "provider": "OpenAI"
+        }
+    ],
+    "full_llm_interaction_log": [
+        {
+            "interaction_id": 1,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Implement hierarchical clustering single linkage.",
+            "prompt": "How to implement single linkage agglomerative clustering using scipy?",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Gave the exact linkage and fcluster function calls.",
+            "student_verification": "Read scipy documentation to confirm linkage methods.",
+            "confidence_level": 5,
+            "task_tag": "Task 2.2",
+            "code_used_verbatim": false
+        },
+        {
+            "interaction_id": 2,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Implement Gaussian quad integration.",
+            "prompt": "Write a scipy.integrate.quad function for integrating e^(-lambda * x) over a normal distribution.",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Demonstrated how to pass arguments into the scipy quad function correctly.",
+            "student_verification": "Tested the integral outputs on dummy data.",
+            "confidence_level": 5,
+            "task_tag": "Task 2.2",
+            "code_used_verbatim": true,
+            "student_modification": "Rewrote the lambda function to match the precise constants mapping from Theorem 1 of the paper."
+        }
+    ],
+    "top_5_prompts": [
+        {
+            "rank": 1,
+            "interaction_id": 1,
+            "prompt": "How to implement single linkage agglomerative clustering using scipy?",
+            "why_important": "Core requirement for the offline aggregation step."
+        },
+        {
+            "rank": 2,
+            "interaction_id": 2,
+            "prompt": "Write a scipy.integrate.quad function for integrating e^(-lambda * x) over a normal distribution.",
+            "why_important": "The fundamental surrogate calculation of the paper."
+        }
+    ],
+    "student declaration": {
+        "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part B.",
+        "understanding acknowledged": true,
+        "signature": "Janhvi Yadav",
+        "date": "2026-03-11"
+    }
+}

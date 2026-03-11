@@ -1,0 +1,47 @@
+{
+    "student_metadata": {
+        "name": "Janhvi Yadav",
+        "roll_number": "230117",
+        "course": "Advanced Machine Learning",
+        "exam": "Mid-Semester Examination",
+        "part": "Part B",
+        "submission_date": "2026-03-11"
+    },
+    "llm_tools_used": [
+        {
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "provider": "OpenAI"
+        }
+    ],
+    "full_llm_interaction_log": [
+        {
+            "interaction_id": 1,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Understand the core projection step of AdaptSVM.",
+            "prompt": "Explain how the RBF kernel expected value is approximated in Algorithm 1 of the AdaptSVM paper.",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Helped break down the complex integral into discrete implementation steps.",
+            "student_verification": "Verified the equations against Section 3 of the paper.",
+            "confidence_level": 5,
+            "task_tag": "Task 1.1",
+            "code_used_verbatim": false
+        }
+    ],
+    "top_5_prompts": [
+        {
+            "rank": 1,
+            "interaction_id": 1,
+            "prompt": "Explain how the RBF kernel expected value is approximated in Algorithm 1 of the AdaptSVM paper.",
+            "why_important": "Essential for understanding the offline aggregation step."
+        }
+    ],
+    "student declaration": {
+        "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part B.",
+        "understanding acknowledged": true,
+        "signature": "Janhvi Yadav",
+        "date": "2026-03-11"
+    }
+}

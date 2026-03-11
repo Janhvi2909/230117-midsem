@@ -1,0 +1,48 @@
+{
+    "student_metadata": {
+        "name": "Janhvi Yadav",
+        "roll_number": "230117",
+        "course": "Advanced Machine Learning",
+        "exam": "Mid-Semester Examination",
+        "part": "Part B",
+        "submission_date": "2026-03-11"
+    },
+    "llm_tools_used": [
+        {
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "provider": "OpenAI"
+        }
+    ],
+    "full_llm_interaction_log": [
+        {
+            "interaction_id": 1,
+            "date": "2026-03-11",
+            "tool_name": "ChatGPT",
+            "model": "GPT-4",
+            "purpose": "Generate appropriate synthetic dataset.",
+            "prompt": "Write python code using make_classification to generate a dataset with K=20 and 5000 samples.",
+            "llm_response_used": "Partially",
+            "how_it_helped": "Provided the boilerplate for dataset generation.",
+            "student_verification": "Checked the generated dataset shapes and properties.",
+            "confidence_level": 5,
+            "task_tag": "Task 2.1",
+            "code_used_verbatim": true,
+            "student_modification": "I modified the random_state to ensure reproducibility and changed labels to {-1, 1} instead of {0, 1}."
+        }
+    ],
+    "top_5_prompts": [
+        {
+            "rank": 1,
+            "interaction_id": 1,
+            "prompt": "Write python code using make_classification to generate a dataset with K=20 and 5000 samples.",
+            "why_important": "Setup the correct environment for testing."
+        }
+    ],
+    "student declaration": {
+        "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part B.",
+        "understanding acknowledged": true,
+        "signature": "Janhvi Yadav",
+        "date": "2026-03-11"
+    }
+}
